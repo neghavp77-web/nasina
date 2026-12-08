@@ -1,0 +1,6 @@
+{
+  "name": "Sisco Media School",
+  "description": "Kerala's Next-Generation AI, Digital Marketing, Multimedia & Creative Media Academy",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
